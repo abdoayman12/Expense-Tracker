@@ -1,0 +1,150 @@
+.RightSec{
+    width: 30%;
+    padding: 20px;
+    background-color: var(--white);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+.RightSec .container_RightSec{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.RightSec .profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.RightSec .profile img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary);
+}
+.RightSec .profile h2{
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+.RightSec .stat_card{
+    display: flex;
+    align-items: center;
+    background-color: var(--bg);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    border-right: 3px solid var(--primary);
+}
+.RightSec .stat_card.budget{
+    justify-content: space-between;
+}
+.btn_Add_Or_Upd_Budget{
+    padding: 8px 12px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.RightSec p.progress{
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.RightSec .progress_container{
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 15px;
+}
+.RightSec .progress_container .progress_bar{
+    height: 100%;
+    background-color: var(--primary);
+    border-radius: 8px;
+    transition: width 0.5s ease-in-out;
+}
+.RightSec .btn_add{
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+.Div_Add_Or_Upd_Budget {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    z-index: 1000;
+}
+.Div_Add_Or_Upd_Budget input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+.Div_Add_Or_Upd_Budget .btn_submit {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    outline: none;
+    margin-bottom: 10px;
+    transition: background-color 0.3s ease;
+}
+.Div_Add_Or_Upd_Budget .btn_submit:hover {
+    background-color: #1e40af;
+}
+.Div_Add_Or_Upd_Budget .btn_cancel {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--red);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    outline: none;
+    transition: background-color 0.3s ease;
+}
+.Div_Add_Or_Upd_Budget .btn_cancel:hover {
+    background-color: #b91c1c;
+}
+@media (max-width: 767px) {
+    .RightSec{
+        width: 100%;
+        height: auto;
+        transform: translateY(50px);
+    }
+}

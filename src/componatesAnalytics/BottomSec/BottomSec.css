@@ -1,0 +1,27 @@
+.BottomSec {
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+.BottomSec .table_Ex {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.BottomSec .table_Ex th,
+.BottomSec .table_Ex td {
+    padding: 1rem;
+    text-align: right;
+    border-bottom: 1px solid #f1f5f9;
+}
+.BottomSec .table_Ex td {
+    background-color: white;
+    font-weight: bold;
+}
+.BottomSec .table_Ex td.down {
+    color: var(--green);
+}
+.BottomSec .table_Ex td.up {
+    color: var(--red);
+}

@@ -1,0 +1,120 @@
+/* القسم الأوسط: الرسم البياني */
+.AnalyticsPage .CenterSec {
+    background: var(--bg);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    height: 350px;
+    position: relative;
+    width: 100%;
+    border-bottom: 2px solid #e2e8f0;
+}
+.AnalyticsPage .CenterSec .container_bar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.bar {
+    width: 40px;
+    background: var(--chart-bar);
+    border-radius: 5px 5px 0 0;
+    position: relative;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bar:hover {
+    opacity: 0.8;
+}
+
+.line-avg {
+    position: absolute;
+    width: 100%;
+    border-top: 2px solid #94a3b8;
+    left: 0;
+    opacity: 0.5;
+}
+
+
+
+
+
+.ListExpense {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 70vh;
+    padding: 20px;
+    border-radius: 7px;
+    overflow-y: auto;
+    background-color: var(--white);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 10000;
+}
+.ListExpense .ListExpense_container {
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ListExpense .ListExpense_container h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+.ListExpense .ListExpense_container .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 15px;
+}
+.ListExpense .ListExpense_container .cards .card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    border-left: 3px solid var(--primary);
+}
+.ListExpense .ListExpense_container .cards .card h4 {
+    font-size: 16px;
+}
+.ListExpense .ListExpense_container .cards .card p {
+    font-size: 14px;
+    color: #64748b;
+}
+.ListExpense .ListExpense_container .cards .card span {
+    font-weight: bold;
+    font-size: 16px;
+    color: var(--red);
+}
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #64748b;
+}
+.overlayDiv {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}

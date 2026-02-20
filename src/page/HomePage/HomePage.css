@@ -1,0 +1,15 @@
+.HomePage{
+    display: flex;
+    justify-content: space-around;
+    height: 100vh;
+    width: 100%;
+}
+@media (max-width: 767px) {
+    .HomePage{
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 1.5rem;
+        align-items: center;
+        height: auto;
+    }
+}

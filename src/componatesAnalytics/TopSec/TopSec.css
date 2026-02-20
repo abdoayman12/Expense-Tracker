@@ -1,0 +1,31 @@
+.TopSec {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+}
+.TopSec .card {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+    padding: 20px;
+    background-color: var(--bg);
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 200px;
+}
+.TopSec .card h4 {
+    font-size: 14px;
+    color: #64748b;
+}
+.TopSec .card p {
+    font-size: 25px;
+    font-weight: bold;
+}
+.TopSec .card p.red {
+    color: var(--red);
+}

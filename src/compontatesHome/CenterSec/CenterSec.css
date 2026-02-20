@@ -1,0 +1,27 @@
+.HomePage .CenterSec{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 40%;
+    height: 100%;
+}
+.CenterSec .CenterSec_container{
+    text-align: center;
+    height: 100%;
+    width: 100%;
+}
+.CenterSec .CenterSec_container h2{
+    margin-top: 20px;
+    color: var(--primary);
+}
+p.not_Expense {
+    color: #777;
+    font-size: 18px;
+    transform: translateY(400px);
+}
+@media (max-width: 767px) {
+    .HomePage .CenterSec{
+        display: none;
+    }
+}
